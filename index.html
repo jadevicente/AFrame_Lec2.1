@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01-Creating a Custom Ground in A-Frame</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+        <a-assets>
+            <img src="assets1/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_diff_4k.jpg" id="floor">  
+            <img src="assets1/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_nor_gl_4k.png" id="floor-NRM">         
+        </a-assets> 
+
+        <a-plane 
+        material ="color: #FFFFFF; 
+                   src: #floor; 
+                   repeat: 5, 5;
+                   normal-map: #floor-NRM;
+                   normal-texture-repeat: 5 5;
+                   roughness: 0.9"
+        rotation ="-90 0 0"
+        scale ="10 10 1">
+        </a-plane>    
+
+    </a-scene>
+</body>
+</html>
